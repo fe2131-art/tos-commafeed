@@ -1,0 +1,94 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official CommaFeed image (athou/commafeed on
+    # Docker Hub, the project's own image; the README
+    # names it as the Docker distribution),
+    # version-pinned to 7.6.2-h2-jvm for amd64 and
+    # arm64 (verified from the registry manifest
+    # list; latest-h2-jvm resolves to the identical
+    # index digest), not latest. The -h2-jvm variant
+    # is the JVM build with the embedded H2 database;
+    # the smaller native -h2 variant could not be
+    # boot-verified in our test stack (its GraalVM
+    # isolate creation fails there), so the JVM
+    # variant is packaged instead (see the research
+    # file).
+    image: athou/commafeed:7.6.2-h2-jvm
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /commafeed/data holds the embedded H2
+      # database (db.mv.db) and the generated session
+      # encryption key (.session-key, see the command
+      # below). Mounting the TOS data folder keeps
+      # accounts, subscriptions and entries across
+      # restarts and upgrades. An empty folder is
+      # safe: CommaFeed creates the database and runs
+      # its migrations on first start (verified live).
+      # H2 is upstream's embedded option for small,
+      # personal instances; no external database is
+      # needed.
+      - /Volume1/DockerAppData/__APP_ID__/data:/commafeed/data
+    # Web UI / API port only (8082 inside the
+    # container): the RSS reader UI and its REST API
+    # are served from this one port.
+    ports:
+      - "18171:8082"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Self-registration stays off (also the upstream
+      # default, pinned here so an upstream default
+      # change cannot silently open it): only the
+      # admin created in the first-run setup wizard
+      # can add accounts.
+      - COMMAFEED_USERS_ALLOW_REGISTRATIONS=false
+    # CommaFeed encrypts the login cookie with a
+    # session key that is randomly generated at
+    # startup unless quarkus.http.auth.session.
+    # encryption-key is set (min. 16 characters), so
+    # without this every restart would log everyone
+    # out. Shipping a fixed key would ship a known
+    # secret, so this command generates a random key
+    # on first start, saves it as .session-key in the
+    # TOS data folder (mode 600) and exports it; on
+    # later starts it reuses that file. No credential
+    # is packaged. LD_LIBRARY_PATH points at the
+    # image's own JDK lib directory: without it the
+    # Semeru java launcher cannot find libjli.so in
+    # some container runtimes (observed live in our
+    # test stack; harmless where it is not needed).
+    # There is also no default admin
+    # account: the first visitor creates the admin in
+    # the setup wizard, so open the app immediately
+    # after installing and create your admin before
+    # anyone else can (see the .lang, disclosed in
+    # all 26 languages).
+    command: ["sh", "-c", "if [ ! -s /commafeed/data/.session-key ]; then head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /commafeed/data/.session-key && chmod 600 /commafeed/data/.session-key; fi; QUARKUS_HTTP_AUTH_SESSION_ENCRYPTION_KEY=$(cat /commafeed/data/.session-key) LD_LIBRARY_PATH=/opt/java/openjdk/lib exec java -Xtune:virtualized -Xminf0.05 -Xmaxf0.1 -jar quarkus-run.jar"]
+    # The connection is plain HTTP and CommaFeed
+    # fetches feeds from the internet; local/LAN
+    # addresses are blocked by default (SSRF
+    # protection), so feeds hosted on your LAN cannot
+    # be subscribed. Use it only on a trusted LAN and
+    # never expose it to the internet (see the .lang,
+    # disclosed in all 26 languages).
+    healthcheck:
+      # The image ships no HEALTHCHECK, so the
+      # compose probes / with the image's own curl
+      # (verified present in the image); / answers
+      # 200 once the server is up, before any login
+      # or first-run setup. Proxy variables are unset
+      # first so the probe always goes directly to
+      # loopback. Verified live: exit 0 against the
+      # running server, exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fsS http://127.0.0.1:8082/ >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18171
+    protocol: http

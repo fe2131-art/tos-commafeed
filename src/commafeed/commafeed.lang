@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the CommaFeed TOS 7 Docker application.
+# File name MUST be: commafeed.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed 是运行在您的 TerraMaster NAS 上的个人 RSS 阅读器，全部在单个容器内。基于官方 athou/commafeed 容器镜像打包（Apache-2.0）。账户、订阅和文章保存在应用数据文件夹中（内嵌 H2 数据库，适合小型个人实例），无需外部数据库。没有默认管理员账户：第一位访问者会在设置向导中创建管理员，因此请在安装后立即打开应用，先于他人创建您的管理员。默认关闭自助注册。它使用明文 HTTP 并从互联网获取订阅源，同时默认阻止本地/局域网地址，因此无法订阅局域网内托管的订阅源：请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 218 MB。"
+
+[zh-hk]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed 是運行在您的 TerraMaster NAS 上的個人 RSS 閱讀器，全部在單個容器內。基於官方 athou/commafeed 容器映像打包（Apache-2.0）。帳戶、訂閱和文章保存在應用程式資料夾中（內嵌 H2 資料庫，適合小型個人實例），無需外部資料庫。沒有預設管理員帳戶：第一位訪客會在設定精靈中建立管理員，因此請在安裝後立即開啟應用，先於他人建立您的管理員。預設關閉自助註冊。它使用明文 HTTP 並從網際網路取得訂閱源，同時預設封鎖本機/區域網路地址，因此無法訂閱區域網路內託管的訂閱源：請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 218 MB。"
+
+[en-us]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed is a personal RSS reader on your TerraMaster NAS, in a single container. Packaged from the official athou/commafeed container image (Apache-2.0). Accounts, subscriptions and entries stay in the app data folder (embedded H2 database, suited to small personal instances); no external database is needed. There is no default admin account: the first visitor creates the admin in the setup wizard, so open the app immediately after installing and create your admin before anyone else can. Self-registration is off by default. It serves plain HTTP and fetches feeds from the internet, while local/LAN addresses are blocked by default, so feeds hosted on your LAN cannot be subscribed: trusted LAN only, never expose it to the internet. First download about 218 MB."
+
+[ko-kr]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed는 TerraMaster NAS에서 단일 컨테이너로 실행되는 개인 RSS 리더입니다. 공식 athou/commafeed 컨테이너 이미지(Apache-2.0)로 패키징되었습니다. 계정, 구독, 글은 앱 데이터 폴더(소규모 개인 인스턴스에 적합한 내장 H2 데이터베이스)에 저장되며 외부 데이터베이스가 필요하지 않습니다. 기본 관리자 계정은 없습니다. 첫 방문자가 설정 마법사에서 관리자를 만들므로 설치 직후 앱을 열어 다른 사람보다 먼저 관리자를 만드십시오. 자체 등록은 기본적으로 꺼져 있습니다. 평문 HTTP로 제공되며 인터넷에서 피드를 가져오고, 로컬/LAN 주소는 기본적으로 차단되어 LAN에서 호스팅되는 피드는 구독할 수 없습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 218 MB입니다."
+
+[ja-jp]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed は TerraMaster NAS 上の単一コンテナで動く個人用 RSS リーダーです。公式 athou/commafeed コンテナイメージ（Apache-2.0）でパッケージングされています。アカウント・購読・記事はアプリのデータフォルダ（小規模な個人利用向けの内蔵 H2 データベース）に保存され、外部データベースは不要です。既定の管理者アカウントはありません。最初にアクセスした人がセットアップウィザードで管理者を作成するため、インストール直後にアプリを開き、他の誰よりも先に管理者を作成してください。自己登録は既定でオフです。平文 HTTP で提供され、インターネットからフィードを取得します。ローカル／LAN アドレスは既定でブロックされるため、LAN 内でホストされたフィードは購読できません。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 218 MB です。"
+
+[de-de]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed ist ein persönlicher RSS-Reader auf Ihrem TerraMaster NAS in einem einzigen Container. Gepackt aus dem offiziellen athou/commafeed-Container-Image (Apache-2.0). Konten, Abonnements und Einträge bleiben im App-Datenordner (eingebettete H2-Datenbank, geeignet für kleine persönliche Instanzen); keine externe Datenbank nötig. Es gibt kein Standard-Administratorkonto: Der erste Besucher erstellt den Administrator im Einrichtungsassistenten, öffnen Sie die App also sofort nach der Installation und erstellen Sie Ihren Administrator, bevor es jemand anderes kann. Selbstregistrierung ist standardmäßig aus. Es läuft über unverschlüsseltes HTTP und lädt Feeds aus dem Internet, während lokale/LAN-Adressen standardmäßig blockiert sind, sodass im LAN gehostete Feeds nicht abonniert werden können: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Erster Download etwa 218 MB."
+
+[fr-fr]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed est un lecteur RSS personnel sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle athou/commafeed (Apache-2.0). Les comptes, abonnements et articles restent dans le dossier de données de l'application (base H2 intégrée, adaptée aux petites instances personnelles) ; aucune base externe n'est requise. Il n'y a pas de compte administrateur par défaut : le premier visiteur crée l'administrateur dans l'assistant de configuration, ouvrez donc l'application immédiatement après l'installation et créez votre administrateur avant tout autre. L'auto-inscription est désactivée par défaut. En HTTP en clair, il récupère les flux depuis Internet, tandis que les adresses locales/LAN sont bloquées par défaut, donc les flux hébergés sur votre LAN ne peuvent pas être suivis : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement d'environ 218 Mo."
+
+[it-it]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed è un lettore RSS personale sul tuo NAS TerraMaster, in un singolo container. Pacchettizzato dall'immagine container ufficiale athou/commafeed (Apache-2.0). Account, iscrizioni e articoli restano nella cartella dati dell'app (database H2 integrato, adatto a piccole istanze personali); non serve un database esterno. Non esiste un account amministratore predefinito: il primo visitatore crea l'amministratore nella procedura guidata, quindi apri l'app subito dopo l'installazione e crea il tuo amministratore prima di chiunque altro. La registrazione autonoma è disattivata per impostazione predefinita. Usa HTTP in chiaro e scarica i feed da Internet, mentre gli indirizzi locali/LAN sono bloccati per impostazione predefinita, quindi i feed ospitati sulla tua LAN non possono essere seguiti: solo LAN fidata, non esporlo mai a Internet. Primo download circa 218 MB."
+
+[es-es]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed es un lector RSS personal en tu NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial athou/commafeed (Apache-2.0). Las cuentas, suscripciones y artículos se quedan en la carpeta de datos de la app (base de datos H2 integrada, adecuada para instancias personales pequeñas); no se necesita una base de datos externa. No hay cuenta de administrador predeterminada: el primer visitante crea el administrador en el asistente de configuración, así que abre la app inmediatamente después de instalarla y crea tu administrador antes que nadie. El autorregistro está desactivado por defecto. Usa HTTP sin cifrar y obtiene fuentes de Internet, mientras que las direcciones locales/LAN están bloqueadas por defecto, por lo que no se pueden seguir fuentes alojadas en tu LAN: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 218 MB."
+
+[hu-hu]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "A CommaFeed egy személyes RSS-olvasó a TerraMaster NAS-án, egyetlen konténerben. A hivatalos athou/commafeed konténerképből csomagolva (Apache-2.0). A fiókok, feliratkozások és bejegyzések az alkalmazás adatmappájában maradnak (beágyazott H2 adatbázis, kis személyes példányokhoz); nincs szükség külső adatbázisra. Nincs alapértelmezett rendszergazdai fiók: az első látogató hozza létre a rendszergazdát a telepítővarázslóban, ezért a telepítés után azonnal nyissa meg az alkalmazást, és mindenki más előtt hozza létre a rendszergazdát. Az önregisztráció alapértelmezés szerint ki van kapcsolva. Titkosítatlan HTTP-t használ és az internetről tölti le a hírcsatornákat, miközben a helyi/LAN címek alapértelmezés szerint tiltva vannak, így a LAN-on hosztolt hírcsatornákra nem lehet feliratkozni: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 218 MB."
+
+[pl-pl]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed to osobisty czytnik RSS na Twoim NAS TerraMaster, w jednym kontenerze. Spakowany z oficjalnego obrazu kontenera athou/commafeed (Apache-2.0). Konta, subskrypcje i wpisy pozostają w folderze danych aplikacji (wbudowana baza H2, odpowiednia dla małych instancji osobistych); nie jest potrzebna zewnętrzna baza danych. Nie ma domyślnego konta administratora: pierwszy odwiedzający tworzy administratora w kreatorze konfiguracji, więc otwórz aplikację natychmiast po instalacji i utwórz swojego administratora, zanim zrobi to ktoś inny. Samodzielna rejestracja jest domyślnie wyłączona. Działa przez niezaszyfrowane HTTP i pobiera kanały z internetu, a adresy lokalne/LAN są domyślnie blokowane, więc nie można subskrybować kanałów hostowanych w Twojej sieci LAN: używaj tylko w zaufanej sieci LAN, nigdy nie wystawiaj na internet. Pierwsze pobranie około 218 MB."
+
+[tr-tr]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan kişisel bir RSS okuyucusudur. Resmi athou/commafeed kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Hesaplar, abonelikler ve girdiler uygulama veri klasöründe kalır (küçük kişisel örnekler için uygun gömülü H2 veritabanı); harici veritabanı gerekmez. Varsayılan yönetici hesabı yoktur: ilk ziyaretçi kurulum sihirbazında yöneticiyi oluşturur, bu yüzden kurulumdan hemen sonra uygulamayı açın ve başkası yapmadan yöneticinizi oluşturun. Kendi kendine kayıt varsayılan olarak kapalıdır. Şifresiz HTTP kullanır ve beslemeleri internetten alır; yerel/LAN adresleri varsayılan olarak engellendiğinden LAN'ınızda barındırılan beslemelere abone olunamaz: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 218 MB."
+
+[ru-ru]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed — персональный RSS-ридер на вашем NAS TerraMaster в одном контейнере. Упакован из официального образа контейнера athou/commafeed (Apache-2.0). Учётные записи, подписки и записи остаются в папке данных приложения (встроенная база H2, подходящая для небольших личных экземпляров); внешняя база данных не нужна. Учётной записи администратора по умолчанию нет: первый посетитель создаёт администратора в мастере настройки, поэтому откройте приложение сразу после установки и создайте администратора раньше других. Саморегистрация по умолчанию отключена. Работает по незашифрованному HTTP и получает ленты из интернета, а локальные/LAN-адреса по умолчанию заблокированы, поэтому на ленты, размещённые в вашей LAN, подписаться нельзя: используйте только в доверенной LAN, никогда не открывайте в интернет. Первая загрузка около 218 МБ."
+
+[pt-pt]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "O CommaFeed é um leitor RSS pessoal no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial athou/commafeed (Apache-2.0). As contas, subscrições e entradas ficam na pasta de dados da aplicação (base de dados H2 integrada, adequada para pequenas instâncias pessoais); não é necessária uma base de dados externa. Não existe conta de administrador predefinida: o primeiro visitante cria o administrador no assistente de configuração, por isso abra a aplicação imediatamente após a instalação e crie o seu administrador antes de qualquer outra pessoa. O autorregisto está desativado por predefinição. Usa HTTP simples e obtém feeds da Internet, enquanto os endereços locais/LAN estão bloqueados por predefinição, pelo que feeds alojados na sua LAN não podem ser subscritos: apenas numa LAN de confiança, nunca o exponha à Internet. Primeira transferência de cerca de 218 MB."
+
+[cs-cz]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed je osobní RSS čtečka na vašem NAS TerraMaster v jediném kontejneru. Zabalená z oficiálního obrazu kontejneru athou/commafeed (Apache-2.0). Účty, odběry a záznamy zůstávají ve složce dat aplikace (vestavěná databáze H2 vhodná pro malé osobní instance); není potřeba externí databáze. Neexistuje výchozí účet správce: první návštěvník vytvoří správce v průvodci nastavením, takže aplikaci otevřete ihned po instalaci a vytvořte svého správce dříve než kdokoli jiný. Samoregistrace je ve výchozím nastavení vypnutá. Používá nešifrované HTTP a stahuje kanály z internetu, zatímco místní/LAN adresy jsou ve výchozím nastavení blokovány, takže kanály hostované ve vaší LAN nelze odebírat: používejte pouze v důvěryhodné LAN, nikdy nevystavujte internetu. První stažení asi 218 MB."
+
+[da-dk]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed er en personlig RSS-læser på din TerraMaster NAS i en enkelt container. Pakket fra det officielle athou/commafeed-containerimage (Apache-2.0). Konti, abonnementer og indlæg bliver i appens datamappe (indbygget H2-database, egnet til små personlige instanser); ingen ekstern database er nødvendig. Der er ingen standard administratorkonto: den første besøgende opretter administratoren i opsætningsguiden, så åbn appen straks efter installationen og opret din administrator, før andre kan. Selvregistrering er slået fra som standard. Den bruger ukrypteret HTTP og henter feeds fra internettet, mens lokale/LAN-adresser er blokeret som standard, så feeds, der hostes på dit LAN, ikke kan abonneres: kun på et betroet LAN, udsæt den aldrig for internettet. Første download cirka 218 MB."
+
+[nl-nl]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed is een persoonlijke RSS-lezer op uw TerraMaster NAS, in één container. Verpakt uit de officiële athou/commafeed-containerimage (Apache-2.0). Accounts, abonnementen en berichten blijven in de gegevensmap van de app (ingebouwde H2-database, geschikt voor kleine persoonlijke instanties); geen externe database nodig. Er is geen standaard beheerdersaccount: de eerste bezoeker maakt de beheerder aan in de installatiewizard, open de app dus onmiddellijk na installatie en maak uw beheerder aan voordat iemand anders dat kan. Zelfregistratie staat standaard uit. Het gebruikt onversleutelde HTTP en haalt feeds van internet, terwijl lokale/LAN-adressen standaard zijn geblokkeerd, zodat feeds op uw LAN niet kunnen worden gevolgd: alleen op een vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 218 MB."
+
+[nb-no]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed er en personlig RSS-leser på din TerraMaster NAS i én container. Pakket fra det offisielle athou/commafeed-containerbildet (Apache-2.0). Kontoer, abonnementer og innlegg blir i appens datamappe (innebygd H2-database, egnet for små personlige instanser); ingen ekstern database er nødvendig. Det finnes ingen standard administratorkonto: den første besøkende oppretter administratoren i oppsettveiviseren, så åpne appen umiddelbart etter installasjon og opprett administratoren din før noen andre kan. Selvregistrering er av som standard. Den bruker ukryptert HTTP og henter feeds fra internett, mens lokale/LAN-adresser er blokkert som standard, så feeds som hostes på ditt LAN kan ikke abonneres på: kun på et pålitelig LAN, aldri eksponer den for internett. Første nedlasting cirka 218 MB."
+
+[sv-se]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed är en personlig RSS-läsare på din TerraMaster NAS i en enda container. Paketerad från den officiella athou/commafeed-containeravbilden (Apache-2.0). Konton, prenumerationer och inlägg stannar i appens datamapp (inbäddad H2-databas, lämplig för små personliga instanser); ingen extern databas behövs. Det finns inget standardadministratörskonto: den första besökaren skapar administratören i installationsguiden, så öppna appen omedelbart efter installationen och skapa din administratör innan någon annan kan. Självregistrering är avstängd som standard. Den använder okrypterad HTTP och hämtar flöden från internet, medan lokala/LAN-adresser är blockerade som standard, så flöden som hostas på ditt LAN kan inte prenumereras på: endast på ett betrott LAN, exponera den aldrig för internet. Första nedladdning cirka 218 MB."
+
+[el-gr]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "Το CommaFeed είναι ένας προσωπικός αναγνώστης RSS στο NAS TerraMaster σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ athou/commafeed (Apache-2.0). Οι λογαριασμοί, οι συνδρομές και οι καταχωρήσεις παραμένουν στον φάκελο δεδομένων της εφαρμογής (ενσωματωμένη βάση H2, κατάλληλη για μικρές προσωπικές περιπτώσεις)· δεν χρειάζεται εξωτερική βάση δεδομένων. Δεν υπάρχει προεπιλεγμένος λογαριασμός διαχειριστή: ο πρώτος επισκέπτης δημιουργεί τον διαχειριστή στον οδηγό εγκατάστασης, οπότε ανοίξτε την εφαρμογή αμέσως μετά την εγκατάσταση και δημιουργήστε τον διαχειριστή σας πριν από οποιονδήποτε άλλον. Η αυτοεγγραφή είναι απενεργοποιημένη από προεπιλογή. Χρησιμοποιεί απλό HTTP και λαμβάνει ροές από το διαδίκτυο, ενώ οι τοπικές/LAN διευθύνσεις αποκλείονται από προεπιλογή, οπότε ροές που φιλοξενούνται στο LAN σας δεν μπορούν να εγγραφούν: μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 218 MB."
+
+[ro-ro]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed este un cititor RSS personal pe NAS-ul dvs. TerraMaster, într-un singur container. Împachetat din imaginea oficială de container athou/commafeed (Apache-2.0). Conturile, abonamentele și articolele rămân în folderul de date al aplicației (bază de date H2 încorporată, potrivită pentru instanțe personale mici); nu este necesară o bază de date externă. Nu există un cont de administrator implicit: primul vizitator creează administratorul în asistentul de configurare, așa că deschideți aplicația imediat după instalare și creați-vă administratorul înaintea oricui altcuiva. Autoînregistrarea este dezactivată implicit. Folosește HTTP simplu și preia fluxuri de pe internet, în timp ce adresele locale/LAN sunt blocate implicit, astfel încât fluxurile găzduite în LAN-ul dvs. nu pot fi abonate: doar într-un LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare de aproximativ 218 MB."
+
+[th-th]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed คือโปรแกรมอ่าน RSS ส่วนตัวบน NAS TerraMaster ของคุณ ในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการ athou/commafeed (Apache-2.0) บัญชี การสมัครรับข้อมูล และรายการต่างๆ จะอยู่ในโฟลเดอร์ข้อมูลของแอป (ฐานข้อมูล H2 ในตัว เหมาะสำหรับอินสแตนซ์ส่วนตัวขนาดเล็ก) ไม่จำเป็นต้องใช้ฐานข้อมูลภายนอก ไม่มีบัญชีผู้ดูแลระบบเริ่มต้น ผู้เยี่ยมชมคนแรกจะสร้างผู้ดูแลระบบในตัวช่วยตั้งค่า ดังนั้นโปรดเปิดแอปทันทีหลังติดตั้งและสร้างผู้ดูแลระบบของคุณก่อนผู้อื่น การลงทะเบียนด้วยตนเองปิดอยู่ตามค่าเริ่มต้น ใช้ HTTP ธรรมดาและดึงฟีดจากอินเทอร์เน็ต ขณะที่ที่อยู่ภายในเครื่อง/LAN ถูกบล็อกตามค่าเริ่มต้น จึงไม่สามารถสมัครรับฟีดที่โฮสต์บน LAN ของคุณได้ ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ตเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 218 MB"
+
+[vi-vn]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed là trình đọc RSS cá nhân trên NAS TerraMaster của bạn, trong một container duy nhất. Đóng gói từ hình ảnh container chính thức athou/commafeed (Apache-2.0). Tài khoản, đăng ký và bài viết nằm trong thư mục dữ liệu của ứng dụng (cơ sở dữ liệu H2 nhúng, phù hợp với các phiên bản cá nhân nhỏ); không cần cơ sở dữ liệu bên ngoài. Không có tài khoản quản trị mặc định: khách truy cập đầu tiên tạo quản trị viên trong trình hướng dẫn thiết lập, vì vậy hãy mở ứng dụng ngay sau khi cài đặt và tạo quản trị viên của bạn trước bất kỳ ai khác. Tự đăng ký tắt theo mặc định. Ứng dụng dùng HTTP thuần và lấy nguồn cấp dữ liệu từ internet, trong khi địa chỉ cục bộ/LAN bị chặn theo mặc định, nên không thể đăng ký các nguồn cấp được lưu trữ trên LAN của bạn: chỉ dùng trong LAN tin cậy, không bao giờ phơi bày ra internet. Tải xuống lần đầu khoảng 218 MB."
+
+[id-id]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed adalah pembaca RSS pribadi di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari image kontainer resmi athou/commafeed (Apache-2.0). Akun, langganan, dan entri tetap di folder data aplikasi (basis data H2 tertanam, cocok untuk instans pribadi kecil); tidak perlu basis data eksternal. Tidak ada akun admin bawaan: pengunjung pertama membuat admin di panduan penyiapan, jadi buka aplikasi segera setelah memasang dan buat admin Anda sebelum orang lain bisa. Pendaftaran mandiri nonaktif secara bawaan. Aplikasi ini memakai HTTP biasa dan mengambil umpan dari internet, sementara alamat lokal/LAN diblokir secara bawaan, sehingga umpan yang dihosting di LAN Anda tidak dapat dilanggani: hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 218 MB."
+
+[ar-sa]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed هو قارئ RSS شخصي على جهاز TerraMaster NAS الخاص بك، في حاوية واحدة. مُجمَّع من صورة الحاوية الرسمية athou/commafeed (Apache-2.0). تبقى الحسابات والاشتراكات والإدخالات في مجلد بيانات التطبيق (قاعدة بيانات H2 مدمجة، مناسبة للمثيلات الشخصية الصغيرة)؛ لا حاجة لقاعدة بيانات خارجية. لا يوجد حساب مسؤول افتراضي: الزائر الأول ينشئ المسؤول في معالج الإعداد، لذا افتح التطبيق فورًا بعد التثبيت وأنشئ المسؤول الخاص بك قبل أي شخص آخر. التسجيل الذاتي متوقف افتراضيًا. يستخدم HTTP عاديًا ويجلب الخلاصات من الإنترنت، بينما تُحظر عناوين المحلي/LAN افتراضيًا، لذا لا يمكن الاشتراك في الخلاصات المستضافة على شبكتك المحلية: استخدمه فقط على LAN موثوقة، ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 218 MB."
+
+[he-il]
+name = "CommaFeed"
+auth = "__PUBLISHER__"
+descript = "CommaFeed הוא קורא RSS אישי ב-NAS TerraMaster שלך, במכל יחיד. ארוז מתמונת המכל הרשמית athou/commafeed (Apache-2.0). החשבונות, המינויים והרשומות נשארים בתיקיית הנתונים של האפליקציה (מסד נתונים H2 מובנה, מתאים למופעים אישיים קטנים); אין צורך במסד נתונים חיצוני. אין חשבון מנהל ברירת מחדל: המבקר הראשון יוצר את המנהל באשף ההגדרה, לכן פתח את האפליקציה מיד לאחר ההתקנה וצור את המנהל שלך לפני כל אחד אחר. הרישום העצמי כבוי כברירת מחדל. הוא משתמש ב-HTTP רגיל ומביא הזנות מהאינטרנט, בעוד שכתובות מקומיות/LAN חסומות כברירת מחדל, כך שלא ניתן להירשם להזנות המתארחות ב-LAN שלך: רק ב-LAN מהימן, לעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-218 MB."
