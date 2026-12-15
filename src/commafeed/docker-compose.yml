@@ -18,18 +18,23 @@ services:
     image: athou/commafeed:7.6.2-h2-jvm
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User
+    # (JVM app, no entrypoint). Runs as 1000:1000;
+    # the TOS installer chowns the data folder to
+    # this user.
+    user: "1000:1000"
+    # /commafeed/data holds the embedded H2
+    # database (db.mv.db) and the generated session
+    # encryption key (.session-key, see the command
+    # below). Mounting the TOS data folder keeps
+    # accounts, subscriptions and entries across
+    # restarts and upgrades. An empty folder is
+    # safe: CommaFeed creates the database and runs
+    # its migrations on first start (verified live).
+    # H2 is upstream's embedded option for small,
+    # personal instances; no external database is
+    # needed.
     volumes:
-      # /commafeed/data holds the embedded H2
-      # database (db.mv.db) and the generated session
-      # encryption key (.session-key, see the command
-      # below). Mounting the TOS data folder keeps
-      # accounts, subscriptions and entries across
-      # restarts and upgrades. An empty folder is
-      # safe: CommaFeed creates the database and runs
-      # its migrations on first start (verified live).
-      # H2 is upstream's embedded option for small,
-      # personal instances; no external database is
-      # needed.
       - /Volume1/DockerAppData/__APP_ID__/data:/commafeed/data
     # Web UI / API port only (8082 inside the
     # container): the RSS reader UI and its REST API
